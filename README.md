@@ -1,34 +1,67 @@
-# How They Built the Pyramids - Мод-меню и таблица .CT
+# How They Built the Pyramids - Скрижаль Зодчего v2.0
 
-**[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/how-they-built-the-pyramids/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/41ca289e-3e82-4c0f-af84-9cad91e1b84a)**
+**[Страница игры и видео-демо](https://neoru-droid.github.io/games/how-they-built-the-pyramids/)** | **[Telegram с фиксами под патчи](https://t.me/neoru_droid)** | **[Boosty](https://boosty.to/cd_tixo/posts/41ca289e-3e82-4c0f-af84-9cad91e1b84a)**
 
-Лагерь 10 уровня со старта, запас монет, кирпичей и глины, быстрый бег, лёгкая переноска блоков и защита от жары + сохранение и `.CT` (`v1.0`, версия `0.43.0`, Windows и Steam Deck).
+Внутриигровое мод-меню в стиле HUD игры (4 вкладки, 18 функций, 3 пресета и живая телеметрия пирамиды), таблица Cheat Engine и стартовый мир для **How They Built the Pyramids** (версия `0.43.0`, Steam AppID `5458210`).
 
 ## Скачать
-- **[Страница игры и все архивы на Boosty](https://boosty.to/cd_tixo/posts/41ca289e-3e82-4c0f-af84-9cad91e1b84a)**
-- **[Архивы на GitHub Releases](https://github.com/neoru-droid/how-they-built-the-pyramids-mod-ru/releases)**
-- **Новые релизы и заказ своей игры на [Boosty](https://boosty.to/cd_tixo):** подписка `120 ₽/мес` на все релизы или разовый пост `150 ₽`, своя игра в очередь - `350 ₽`, разбор вне очереди - `750 ₽`.
-- **Обновления и новые релизы в Telegram:** [@neoru_droid](https://t.me/neoru_droid)
 
-![How They Built the Pyramids - Мод-меню](docs/screenshots/cover_wide.png)
+- **[Страница на витрине neoru-droid](https://neoru-droid.github.io/games/how-they-built-the-pyramids/)** (обзор, 30fps видео-демо, отчёты VirusTotal)
+- **[Boosty - пост релиза и обновления](https://boosty.to/cd_tixo/posts/41ca289e-3e82-4c0f-af84-9cad91e1b84a)**
+- **[GitHub Releases](https://github.com/neoru-droid/how-they-built-the-pyramids-mod-ru/releases)** (`HowTheyBuiltThePyramids-Trainer-RU-v2.0.zip` с установщиком и `HowTheyBuiltThePyramids-CheatMod-RU-v2.0.zip` без `.exe`)
+
+Поддерживаются **Windows 10 / 11** и **Steam Deck / Linux (Proton)**.
+
+![How They Built the Pyramids - Скрижаль Зодчего v2.0](docs/screenshots/cover_wide.png)
 
 ## Установка
-1. **Windows:** закройте игру, распакуйте архив и запустите `HowTheyBuiltThePyramids-Trainer-Setup.exe` -> **«Установить мод-меню»** (в игре `F1` или `L3 + R3`).
-2. **Steam Deck / Linux:** распакуйте архив и выполните `sh install-steamdeck.sh`.
-3. **Удаление:** кнопка **«Удалить мод-меню»** в установщике (или `sh install-steamdeck.sh --uninstall`).
 
-## Функции мод-меню
-![Мод-меню стройки и лагеря](docs/screenshots/mod_menu_ru.png)
+1. **Windows (с установщиком):** закройте игру, распакуйте `HowTheyBuiltThePyramids-Trainer-RU-v2.0.zip` и запустите `HowTheyBuiltThePyramids-Trainer-Setup.exe` -> **«Установить мод-меню»**.
+2. **Windows (без .exe):** распакуйте `HowTheyBuiltThePyramids-CheatMod-RU-v2.0.zip` и запустите `Установить_Скрижаль.bat`.
+3. **Steam Deck / Linux:** выполните `sh install-steamdeck.sh` в распакованной папке.
+4. **Удаление:** кнопка **«Удалить мод-меню»**, `Удалить_Скрижаль.bat` или `sh install-steamdeck.sh --uninstall`.
 
-- **Казна и команда:** `Alt+1` `+1 000` монет, `Alt+2` `+10 000` монет, `Alt+3` командные улучшения 10 ур. (все 5 веток), `Alt+4` `+250` кирпичей и `2 500 г` глины.
-- **Герой и жара:** `Alt+5` отключить перегрев и обморок, `Alt+6` быстрый бег `x1.9` и прыжок `x1.6`, `Alt+7` лёгкая переноска без замедления, `Alt+8` сбросить модификаторы.
+Открытие окна в игре: `F1` (можно сменить на `F2` / `Insert` / `Home`) или `L3 + R3` на геймпаде.
 
-## Таблица Cheat Engine и стартовое сохранение
-![Таблица Cheat Engine](docs/screenshots/ct_1.png)
+## Возможности (v2.0)
 
-- **Таблица (`HowTheyBuiltThePyramids-CheatTable-RU-v1.0.zip`):** те же 8 функций для процесса `Pyramid.exe` в Cheat Engine 7.5+.
-- **Сохранение (`HowTheyBuiltThePyramids-CheatMod-v1.0.zip`):** готовый мир (`50 000` монет, улучшения 10 ур.) -> распаковать `Saves` в `%USERPROFILE%\AppData\LocalLow\PattezGames\How They Built the Pyramids`.
+![Скрижаль Зодчего v2.0 - Пирамида и Золото](docs/screenshots/mod_menu_ru.png)
 
-Нашли баг после патча - пишите в [Issues](https://github.com/neoru-droid/how-they-built-the-pyramids-mod-ru/issues).
+### Пирамида и Золото
+- `Alt+1` - достроить текущий ярус реальными кирпичами (оставляет 1 слот для завершения)
+- `Alt+2` - призвать Золотой кирпич в форму
+- `Alt+3` - +10 000 монет в казну команды
+- `Alt+4` - +50 золотых слитков в инвентарь
+- прокачка всех 5 командных веток лагеря до уровня 10
+- установка или повторное открытие золотого замкового камня вершины
 
-[Сайт каталога](https://neoru-droid.github.io/) · [Каталог на Boosty](https://boosty.to/cd_tixo/posts/2a55d7e9-0f53-4d93-9f66-280981158dec) · [Telegram](https://t.me/neoru_droid) · [GitHub](https://github.com/neoru-droid) · [MIT](LICENSE) · Автор: `neoru-droid`
+### Ушабти и Машины
+- `Alt+5` - глобальная сушка форм (`x1 / x5 / x25`)
+- `Alt+6` - турбо-конвейеры и механические руки (`x1 / x2 / x4`)
+- `Alt+7` - турбо-ушабти (бег x2.5, вместимость x3, расширенный радиус, без усталости)
+- призыв +5 золотых ушабти рядом с зодчим и обновление рынка ушабти
+- +250 кирпичей и 2.5 кг глины в личный зачёт
+
+### Зодчий и Телепорт
+- `Alt+8` - защита от жары, миражей и обморока
+- быстрый бег x1.9 и высокий прыжок x1.6
+- лёгкая переноска кирпичей и глины без замедления
+- открытие всех перчаток и сандалий торговца в гардеробе
+- телепорт на рабочий ярус кладки и возврат в лагерь к Нилу
+
+### Настройки и сервис
+- пресеты **«Свободная стройка»** и **«Бог-архитектор»**, `Alt+0` паник-сброс всех режимов
+- выбор клавиши вызова (`F1 / F2 / Insert / Home`), масштаб окна (`80% / 100% / 125%`) с автосохранением в `pyramids_trainer.cfg`
+- офлайн-снимок папки `Saves` в один клик
+
+## Таблица Cheat Engine (`HowTheyBuiltThePyramids_RU_v2.0.CT`)
+
+![Таблица Cheat Engine для How They Built the Pyramids](docs/screenshots/ct_1.png)
+
+Отдельная таблица для Cheat Engine 7.5+ (`HowTheyBuiltThePyramids-CheatTable-RU-v2.0.zip`) подключается к `Pyramid.exe` без изменения файлов игры.
+
+## Стартовый мир (готовое сохранение)
+
+Архив `HowTheyBuiltThePyramids-Save-v2.0.zip` содержит чистые JSON-файлы мира (`50 000` монет и командные улучшения уровня `10`). Распакуйте папку `Saves` в `%USERPROFILE%\AppData\LocalLow\PattezGames\How They Built the Pyramids`.
+
+Автор: neoru-droid
