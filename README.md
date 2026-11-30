@@ -1,5 +1,7 @@
 # How They Built the Pyramids - Мод-меню и таблица .CT
 
+**[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/how-they-built-the-pyramids/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/41ca289e-3e82-4c0f-af84-9cad91e1b84a)**
+
 Лагерь 10 уровня со старта, запас монет, кирпичей и глины, быстрый бег, лёгкая переноска блоков и защита от жары + сохранение и `.CT` (`v1.0`, версия `0.43.0`, Windows и Steam Deck).
 
 ## Скачать
