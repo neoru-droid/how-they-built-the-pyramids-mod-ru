@@ -1,3 +1,37 @@
+<!-- NEORU_EN_START -->
+[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/how-they-built-the-pyramids/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/41ca289e-3e82-4c0f-af84-9cad91e1b84a)
+
+# How They Built the Pyramids - Mod Menu & Cheat Engine Table (.CT)
+
+Architect's Tablet v2.0 mod menu, .CT table, and save: finish tiers, Golden Brick, treasury, shabti, x25 drying, x4 belts, merchant gear, and teleports.
+
+Interface: RU (EN update planned)
+
+## Features
+
+- Complete current pyramid tier, spawn Golden Brick, +10,000 treasury, +50 gold ingots, and level 10 camp
+- x25 brick mold drying, x4 turbo conveyors, turbo shabti, +5 golden shabti, and market refresh
+- Heat immunity, 1.9x sprint, featherweight carry, merchant gear, teleports, 3 presets, and save backup
+
+## Install
+
+1. Download the latest archive from Releases or Boosty and extract the full folder.
+2. On Windows run the setup `.exe`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+
+VirusTotal: [HowTheyBuiltThePyramids-CheatMod-RU-v2.0.zip - 0/67](https://www.virustotal.com/gui/file/762a6527314075d71883e7c41ca5161d72165a9fc891c19a0e31ad303992dfe6) · [HowTheyBuiltThePyramids-Trainer-RU-v2.0.zip - 5/67](https://www.virustotal.com/gui/file/0de6a6514013085256f003125ab0217a81c48a102a4f5613368e39a72c0310b4)
+
+## Links
+
+- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/how-they-built-the-pyramids/)
+- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/41ca289e-3e82-4c0f-af84-9cad91e1b84a)
+- [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
+- [All games catalog](https://neoru-droid.github.io/en/)
+<!-- NEORU_EN_END -->
+
+---
+
+<a id="ru"></a>
+
 # How They Built the Pyramids - Скрижаль Зодчего v2.0
 
 **[Страница игры и видео-демо](https://neoru-droid.github.io/games/how-they-built-the-pyramids/)** | **[Telegram с фиксами под патчи](https://t.me/neoru_droid)** | **[Boosty](https://boosty.to/cd_tixo/posts/41ca289e-3e82-4c0f-af84-9cad91e1b84a)**
