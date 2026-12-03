@@ -16,14 +16,14 @@ Interface: RU (EN update planned)
 ## Install
 
 1. Download the latest archive from Releases or Boosty and extract the full folder.
-2. On Windows run the setup `.exe`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+2. On Windows extract and use `HowTheyBuiltThePyramids-Trainer.bat` (0 `.exe`); on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
 
 VirusTotal: [HowTheyBuiltThePyramids-CheatMod-RU-v2.0.zip - 0/67](https://www.virustotal.com/gui/file/762a6527314075d71883e7c41ca5161d72165a9fc891c19a0e31ad303992dfe6) · [HowTheyBuiltThePyramids-Trainer-RU-v2.0.zip - 5/67](https://www.virustotal.com/gui/file/0de6a6514013085256f003125ab0217a81c48a102a4f5613368e39a72c0310b4)
 
 ## Links
 
 - [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/how-they-built-the-pyramids/)
-- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/41ca289e-3e82-4c0f-af84-9cad91e1b84a)
+- [Boosty (voluntary support & mirror)](https://boosty.to/cd_tixo/posts/41ca289e-3e82-4c0f-af84-9cad91e1b84a)
 - [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
 - [All games catalog](https://neoru-droid.github.io/en/)
 <!-- NEORU_EN_END -->
@@ -50,7 +50,7 @@ VirusTotal: [HowTheyBuiltThePyramids-CheatMod-RU-v2.0.zip - 0/67](https://www.vi
 
 ## Установка
 
-1. **Windows (с установщиком):** закройте игру, распакуйте `HowTheyBuiltThePyramids-Trainer-RU-v2.0.zip` и запустите `HowTheyBuiltThePyramids-Trainer-Setup.exe` -> **«Установить мод-меню»**.
+1. **Windows (с установщиком):** закройте игру, распакуйте `HowTheyBuiltThePyramids-Trainer-RU-v2.0.zip` и запустите `HowTheyBuiltThePyramids-Trainer.bat (0 .exe)` -> **«Установить мод-меню»**.
 2. **Windows (без .exe):** распакуйте `HowTheyBuiltThePyramids-CheatMod-RU-v2.0.zip` и запустите `Установить_Скрижаль.bat`.
 3. **Steam Deck / Linux:** выполните `sh install-steamdeck.sh` в распакованной папке.
 4. **Удаление:** кнопка **«Удалить мод-меню»**, `Удалить_Скрижаль.bat` или `sh install-steamdeck.sh --uninstall`.
