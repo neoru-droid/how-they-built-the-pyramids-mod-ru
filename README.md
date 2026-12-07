@@ -1,5 +1,5 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/how-they-built-the-pyramids/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/41ca289e-3e82-4c0f-af84-9cad91e1b84a)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/how-they-built-the-pyramids/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/41ca289e-3e82-4c0f-af84-9cad91e1b84a)
 
 # How They Built the Pyramids - Mod Menu & Cheat Engine Table (.CT)
 
@@ -30,7 +30,7 @@ VirusTotal: [HowTheyBuiltThePyramids-CheatMod-RU-v2.0.zip - 0/67](https://www.vi
 
 ---
 
-<a id="ru"></a>
+<a id="user-content-ru"></a>
 
 # How They Built the Pyramids - Скрижаль Зодчего v2.0
 
