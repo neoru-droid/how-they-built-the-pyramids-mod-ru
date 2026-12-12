@@ -1,11 +1,11 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru) · [Game Showcase](https://neoru-droid.github.io/games/how-they-built-the-pyramids/)
+[Русский ↓](#user-content-ru) · [Game Showcase](https://neoru-droid.com/games/how-they-built-the-pyramids/)
 
 # How They Built the Pyramids - Mod Menu & Cheat Engine Table (.CT)
 
 Architect's Tablet v2.0 mod menu, .CT table, and save: finish tiers, Golden Brick, treasury, shabti, x25 drying, x4 belts, merchant gear, and teleports.
 
-**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/games/how-they-built-the-pyramids/)**
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.com/games/how-they-built-the-pyramids/)**
 
 Mirror: [GitHub Releases](https://github.com/neoru-droid/how-they-built-the-pyramids-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/41ca289e-3e82-4c0f-af84-9cad91e1b84a)
 
@@ -26,9 +26,9 @@ VirusTotal: [HowTheyBuiltThePyramids-CheatMod-RU-v2.0.zip - 0/67](https://www.vi
 
 ## Links
 
-- [Showcase (demo & screenshots)](https://neoru-droid.github.io/games/how-they-built-the-pyramids/)
+- [Showcase (demo & screenshots)](https://neoru-droid.com/games/how-they-built-the-pyramids/)
 - [Boosty (voluntary support & mirror)](https://boosty.to/cd_tixo/posts/41ca289e-3e82-4c0f-af84-9cad91e1b84a)
-- [All games catalog](https://neoru-droid.github.io/en/)
+- [All games catalog](https://neoru-droid.com/en/)
 <!-- NEORU_EN_END -->
 
 ---
@@ -39,13 +39,13 @@ VirusTotal: [HowTheyBuiltThePyramids-CheatMod-RU-v2.0.zip - 0/67](https://www.vi
 
 Внутриигровое мод-меню в стиле HUD игры (4 вкладки, 18 функций, 3 пресета и живая телеметрия пирамиды), таблица Cheat Engine и стартовый мир для **How They Built the Pyramids** (версия `0.43.0`, Steam AppID `5458210`).
 
-**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/how-they-built-the-pyramids/)**
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.com/games/how-they-built-the-pyramids/)**
 
 Зеркало: [GitHub Releases](https://github.com/neoru-droid/how-they-built-the-pyramids-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/41ca289e-3e82-4c0f-af84-9cad91e1b84a) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ## Скачать
 
-- **[Страница на витрине neoru-droid](https://neoru-droid.github.io/games/how-they-built-the-pyramids/)** (обзор, 30fps видео-демо, отчёты VirusTotal)
+- **[Страница на витрине neoru-droid](https://neoru-droid.com/games/how-they-built-the-pyramids/)** (обзор, 30fps видео-демо, отчёты VirusTotal)
 - **[Boosty - пост релиза и обновления](https://boosty.to/cd_tixo/posts/41ca289e-3e82-4c0f-af84-9cad91e1b84a)**
 - **[GitHub Releases](https://github.com/neoru-droid/how-they-built-the-pyramids-mod-ru/releases)** (`HowTheyBuiltThePyramids-Trainer-RU-v2.0.zip` с установщиком и `HowTheyBuiltThePyramids-CheatMod-RU-v2.0.zip` без `.exe`)
 
